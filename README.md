@@ -12,7 +12,6 @@ Currently pursuing B.Tech at NIT Jalandhar with interests in:
 
 - Full Stack Development
 - Machine Learning & AI
-- System Design
 - Backend Engineering
 - Data Structures & Algorithms
 
@@ -27,12 +26,6 @@ Currently pursuing B.Tech at NIT Jalandhar with interests in:
 | Databases | MongoDB, MySQL |
 | Tools | Git, GitHub, Docker, Linux, Postman, Vercel |
 
-### Featured Work
-
-- 🚁 AI-Driven SAR Drone System
-- 🎬 Movie Recommendation System
-- 🌐 Personal Portfolio — arshjot.me
-- 💻 Full Stack Web Applications
 
 </td>
 
