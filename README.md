@@ -22,7 +22,6 @@ Currently pursuing B.Tech at NIT Jalandhar with interests in:
 | Languages | C++, Python, JavaScript, SQL |
 | Frontend | React.js, Next.js, HTML, CSS |
 | Backend | Node.js, Express.js |
-| AI / ML | TensorFlow, Scikit-Learn, Pandas, NumPy, LangChain |
 | Databases | MongoDB, MySQL |
 | Tools | Git, GitHub, Docker, Linux, Postman, Vercel |
 
